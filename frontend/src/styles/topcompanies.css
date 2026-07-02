@@ -1,0 +1,50 @@
+.companies-section{
+    padding:80px 0;
+    background:#f8f9fa;
+}
+
+.company-card{
+    background:white;
+    border-radius:15px;
+    padding:30px 20px;
+    text-align:center;
+    transition:.3s;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    height:100%;
+}
+
+.company-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+}
+
+.company-icon{
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.google{
+    color:#EA4335;
+}
+
+.microsoft{
+    color:#00A4EF;
+}
+
+.amazon{
+    color:#FF9900;
+}
+
+.infosys{
+    color:#007CC3;
+}
+
+.tcs{
+    color:#E31837;
+}
+
+.company-card h6{
+    font-size:18px;
+    font-weight:600;
+    margin:0;
+}

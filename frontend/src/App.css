@@ -1,0 +1,121 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f9;
+}
+
+/* Navbar */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1e3a8a;
+  color: white;
+  padding: 15px 40px;
+}
+
+.navbar h2 {
+  margin: 0;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+  color: #ffd700;
+}
+
+.nav-links button {
+  background: crimson;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.nav-links button:hover {
+  background: darkred;
+}
+
+/* Search Box */
+
+input[type="text"] {
+  width: 350px;
+  padding: 12px;
+  margin: 20px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+/* Job Card */
+
+.job-card {
+  background: white;
+  width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 3px 12px rgba(0,0,0,0.15);
+}
+
+.job-card h2 {
+  color: #1e3a8a;
+  margin-bottom: 10px;
+}
+
+.job-card p {
+  margin: 8px 0;
+}
+
+.job-card button {
+  margin-top: 15px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.job-card button:hover {
+  background: #1d4ed8;
+}
+
+/* Employer Dashboard */
+
+.dashboard-card {
+  border-radius: 20px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15) 
+}
+
+.dashboard-card h5 {
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+.dashboard-card h2 {
+  color: #1e3a8a;
+  font-weight: bold;
+}
+
+.dashboard-card svg {
+  margin-bottom: 10px;
+}

@@ -1,0 +1,54 @@
+.dashboard-card {
+    border-radius: 20px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15) !important;
+}
+
+.card,
+.job-card,
+.feature-card,
+.dashboard-card {
+    transition: all 0.3s ease;
+}
+
+.card:hover,
+.job-card:hover,
+.feature-card:hover,
+.dashboard-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(0,0,0,.15);
+}
+
+.btn{
+    transition: all .3s ease;
+}
+
+.btn:hover{
+    transform: translateY(-2px);
+}
+
+.btn {
+    border-radius: 10px;
+    font-weight: 500;
+}
+
+.btn-primary {
+    background-color: #0d6efd;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #0b5ed7;
+}
+
+.btn-danger:hover,
+.btn-success:hover,
+.btn-warning:hover {
+    transform: translateY(-2px);
+    transition: 0.2s ease;
+}

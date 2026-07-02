@@ -1,0 +1,29 @@
+.post-job-page{
+    min-height:100vh;
+    background:#f4f7fb;
+    padding:60px 0;
+}
+
+.post-job-card{
+    background:#fff;
+    border-radius:15px;
+    padding:40px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.post-job-card h2{
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.post-job-card p{
+    color:#6c757d;
+    margin-bottom:30px;
+}
+
+.btn-post{
+    width:100%;
+    padding:12px;
+    font-size:18px;
+    border-radius:10px;
+}
